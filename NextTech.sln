@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NextTech_Api", "NextTech_Api\NextTech_Api.csproj", "{46689214-A39E-44DD-BEF7-A0D6A987F32D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NextTech_Web", "NextTech_Web\NextTech_Web.csproj", "{BA19CB45-EF34-48E3-A578-350EFFC72586}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{46689214-A39E-44DD-BEF7-A0D6A987F32D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46689214-A39E-44DD-BEF7-A0D6A987F32D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46689214-A39E-44DD-BEF7-A0D6A987F32D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46689214-A39E-44DD-BEF7-A0D6A987F32D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BA19CB45-EF34-48E3-A578-350EFFC72586}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA19CB45-EF34-48E3-A578-350EFFC72586}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA19CB45-EF34-48E3-A578-350EFFC72586}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA19CB45-EF34-48E3-A578-350EFFC72586}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DC2C2F59-8A0C-4FD5-B6E6-BBEA51B7DA15}
+	EndGlobalSection
+EndGlobal
